@@ -3,13 +3,15 @@
  * Helper Functions
  */
 
-require_once 'config.php';
-
 /**
  * Get configuration value
  */
 function getConfig() {
-    return require 'config.php';
+    static $config = null;
+    if ($config === null) {
+        $config = require 'config.php';
+    }
+    return $config;
 }
 
 /**
