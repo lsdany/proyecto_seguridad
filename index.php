@@ -5,7 +5,7 @@ $config = getConfig();
 $posts = loadPosts();
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,14 +18,14 @@ $posts = loadPosts();
             <h1><?php echo h($config['site_name']); ?></h1>
             <nav>
                 <a href="index.php">Home</a>
-                <a href="add.php">New Post</a>
+                <a href="add.php">Nuevo Post</a>
             </nav>
         </header>
 
         <main>
             <?php if (empty($posts)): ?>
                 <div class="empty-state">
-                    <p>No blog posts yet. <a href="add.php">Create your first post!</a></p>
+                    <p>No blog posts yet. <a href="add.php">Crea tu primer post!</a></p>
                 </div>
             <?php else: ?>
                 <div class="posts-list">

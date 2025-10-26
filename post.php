@@ -27,7 +27,7 @@ $config = getConfig();
             <h1><?php echo h($config['site_name']); ?></h1>
             <nav>
                 <a href="index.php">Home</a>
-                <a href="add.php">New Post</a>
+                <a href="add.php">Nuevo Post</a>
             </nav>
         </header>
 
@@ -42,7 +42,7 @@ $config = getConfig();
                     <?php echo nl2br(h($post['content'])); ?>
                 </div>
                 <div class="post-footer">
-                    <a href="index.php" class="back-button">← Back to all posts</a>
+                    <a href="index.php" class="back-button">← Regresar</a>
                 </div>
             </article>
         </main>

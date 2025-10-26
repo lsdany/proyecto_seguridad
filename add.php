@@ -10,11 +10,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $author = isset($_POST['author']) ? trim($_POST['author']) : '';
     
     if (empty($title)) {
-        $errors[] = 'Title is required';
+        $errors[] = 'Titulo es requerido';
     }
     
     if (empty($content)) {
-        $errors[] = 'Content is required';
+        $errors[] = 'El contenido es requerido';
     }
     
     if (empty($errors)) {
@@ -47,7 +47,7 @@ $config = getConfig();
 
         <main>
             <div class="form-container">
-                <h1>Create New Post</h1>
+                <h1>Crear Nuevo Post</h1>
                 
                 <?php if (!empty($errors)): ?>
                     <div class="alert alert-error">
@@ -61,7 +61,7 @@ $config = getConfig();
                 
                 <form method="POST" action="add.php" class="post-form">
                     <div class="form-group">
-                        <label for="title">Title *</label>
+                        <label for="title">Titulo *</label>
                         <input 
                             type="text" 
                             id="title" 
@@ -79,7 +79,7 @@ $config = getConfig();
                             name="author" 
                             value="<?php echo isset($_POST['author']) ? h($_POST['author']) : h($config['author']); ?>"
                         >
-                        <small>Leave empty to use default author</small>
+                        <small>Deje vacío para usar el autor por defecto</small>
                     </div>
                     
                     <div class="form-group">
@@ -93,8 +93,8 @@ $config = getConfig();
                     </div>
                     
                     <div class="form-actions">
-                        <button type="submit" class="btn btn-primary">Publish Post</button>
-                        <a href="index.php" class="btn btn-secondary">Cancel</a>
+                        <button type="submit" class="btn btn-primary">Publicar Post</button>
+                        <a href="index.php" class="btn btn-secondary">Cancelar</a>
                     </div>
                 </form>
             </div>
